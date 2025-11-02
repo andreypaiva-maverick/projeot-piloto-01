@@ -1,0 +1,50 @@
+body {
+  padding: 0;
+  margin: 0;
+  background: #f0f4f8;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.large { font-size: 3rem; font-weight: 700; }
+.small { font-size: 0.9rem; }
+
+#login-banner {
+  background: #0d6efd;
+  color: white;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,.1);
+}
+
+#login-controls { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+#login-controls input { max-width: 120px; }
+
+.operator-selected { background: white !important; color: #0d6efd !important; }
+
+.ticket-card {
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+
+.panel {
+  background: #0d6efd;
+  color: white;
+  padding: 1rem;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.nav-link { cursor: pointer; }
+
+.card { border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+
+@media(max-width:768px) {
+  #login-banner { flex-direction: column; align-items: flex-start; gap: 5px; }
+  #login-controls input { max-width: 100%; }
+}
